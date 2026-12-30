@@ -1,0 +1,25 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check links, anchors and assets
+        run: python3 scripts/check.py
+      - name: Serve the page and read it back
+        run: |
+          python3 -m http.server 8080 >/dev/null 2>&1 &
+          sleep 2
+          curl -fsS http://localhost:8080/ -o /tmp/served.html
+          grep -q 'arch-hero' /tmp/served.html
+          curl -fsS http://localhost:8080/styles.css -o /dev/null
+          curl -fsS http://localhost:8080/photos/rag-refusal.png -o /dev/null

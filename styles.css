@@ -162,6 +162,9 @@ body { color: var(--arch-text); font-family: var(--font); -webkit-font-smoothing
     margin-bottom: 3px;
 }
 .arch-gen-note { color: var(--arch-muted); }
+.arch a.arch-num-link { color: inherit; border-bottom: none; }
+.arch a.arch-num-link:hover { color: var(--arch-accent2); border-bottom-color: transparent; }
+.arch a.arch-num-link:focus-visible { color: var(--arch-accent2); }
 
 .arch-proofs { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 16px 0 0; }
 .arch-proofs li {

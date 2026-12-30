@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>2026, counted - Mohamed Ghoniem</title>
 <meta name="description" content="A year of public work: seven systems, 691 commits, and the numbers behind them.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,15 +20,15 @@
     <button type="button" class="arch-theme" id="theme">Light</button>
   </div>
   <h1 class="arch-title">2026, counted</h1>
-  <p class="arch-standfirst">The systems I shipped this year, the fixes that landed in other people's code, the numbers behind both, and the parts that did not work. Every claim on this page links to the thing that proves it.</p>
+  <p class="arch-standfirst">The systems I shipped this year, the fixes that landed in other people's code, the numbers behind both, and the parts that did not work. Every number and every pull request here links to the query, the README or the pull request that proves it.</p>
   <p class="arch-byline">Mohamed Ghoniem, senior software engineer in Cairo. Flutter and AI systems.</p>
   <dl class="arch-stats">
-    <div class="arch-stat"><dt class="arch-stat-value">691</dt><dd class="arch-stat-note">commits authored in 2026</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value">59</dt><dd class="arch-stat-note">pull requests merged</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value">8</dt><dd class="arch-stat-note">of those in code I do not own</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value">15</dt><dd class="arch-stat-note">public repos started this year</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value">10</dt><dd class="arch-stat-note">posts published</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value">2</dt><dd class="arch-stat-note">packages on pub.dev</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/search?q=author%3AGhon4+committer-date%3A2026-01-01..2026-12-31&type=commits" class="arch-num-link">691</a></dt><dd class="arch-stat-note">commits authored in 2026</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/search?q=author%3AGhon4+is%3Apr+is%3Amerged+created%3A2026-01-01..2026-12-31&type=issues" class="arch-num-link">59</a></dt><dd class="arch-stat-note">pull requests merged</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="#upstream" class="arch-num-link">8</a></dt><dd class="arch-stat-note">of those in code I do not own</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/Ghon4?tab=repositories" class="arch-num-link">15</a></dt><dd class="arch-stat-note">public repos started this year</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://dev.to/ghon4" class="arch-num-link">10</a></dt><dd class="arch-stat-note">posts published</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://pub.dev/packages/arabic_guard" class="arch-num-link">2</a></dt><dd class="arch-stat-note">packages on pub.dev</dd></div>
   </dl>
   <p class="arch-turn">Ten months of the year left 38 commits between them. December alone left 566.</p>
 </header>
@@ -44,9 +45,9 @@
       <p class="arch-system-line">A document chat that answers only from the files it was given, cites the chunks it used, and refuses everything else. The same repo carries a second system: an agent that proposes a GitHub issue and writes nothing until someone approves it.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It answers user questions from a document collection, citing sources and refusing to respond when the text lacks the required information.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">53 of 53</span><span class="arch-proof-note">questions passed the eval, 21 of 21 refusals correct</span></li>
-        <li><span class="arch-proof-value">1,142 + 181</span><span class="arch-proof-note">backend and client tests, no network in the default run</span></li>
-        <li><span class="arch-proof-value">170</span><span class="arch-proof-note">commits</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/document-chat-rag/blob/main/README.md" class="arch-num-link">53 of 53</a></span><span class="arch-proof-note">questions passed the eval, 21 of 21 refusals correct</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/document-chat-rag/blob/main/README.md" class="arch-num-link">1,142 + 181</a></span><span class="arch-proof-note">backend and client tests, no network in the default run</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/document-chat-rag/commits/main" class="arch-num-link">170</a></span><span class="arch-proof-note">commits</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://github.com/Ghon4/document-chat-rag">repo</a>
@@ -62,8 +63,8 @@
       <p class="arch-system-line">An Arabic-first booking bot for a small air-conditioning business. It asks what is wrong, where, and for a name, offers two slots, and waits for the owner to tap approve before it writes anything into a calendar.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It helps service business owners manage appointments by collecting customer requests in Arabic through chat and adding approved bookings to a calendar.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">35</span><span class="arch-proof-note">tests, no network</span></li>
-        <li><span class="arch-proof-value">1</span><span class="arch-proof-note">approval card between a lead and the calendar</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/booking-operator/blob/main/README.md" class="arch-num-link">35</a></span><span class="arch-proof-note">tests, no network</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/booking-operator/blob/main/README.md" class="arch-num-link">1</a></span><span class="arch-proof-note">approval card between a lead and the calendar</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://github.com/Ghon4/booking-operator">repo</a>
@@ -79,9 +80,9 @@
       <p class="arch-system-line">An agent that reads a repository, picks one defect it can prove is real, writes the test that fails because of it, fixes it, reruns the suite, and packages the pull request under my name.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It helps developers by finding a provable defect in a repository, writing a failing test, implementing a fix, and packaging a pull request.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">165</span><span class="arch-proof-note">tests covering the tool itself</span></li>
-        <li><span class="arch-proof-value">29</span><span class="arch-proof-note">pull requests merged in its own repo</span></li>
-        <li><span class="arch-proof-value">1</span><span class="arch-proof-note">real pull request opened by the tool, merged: mal-ledger #4</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/repo-investigator/blob/main/README.md" class="arch-num-link">165</a></span><span class="arch-proof-note">tests covering the tool itself</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/repo-investigator/pulls?q=is%3Apr+is%3Amerged" class="arch-num-link">29</a></span><span class="arch-proof-note">pull requests merged in its own repo</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/mal-ledger/pull/4" class="arch-num-link">1</a></span><span class="arch-proof-note">real pull request opened by the tool, merged: mal-ledger #4</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://github.com/Ghon4/repo-investigator">repo</a>
@@ -96,9 +97,9 @@
       <p class="arch-system-line">One question, run as an experiment: can a retrieval-distance cutoff replace the model deciding when to refuse? 93 questions over eight documentation files, a cutoff tuned on 53 and scored once on 40 held out.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It evaluates retrieval distance thresholds for developers to determine whether unanswerable questions can be filtered out before calling a language model.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">27 of 30</span><span class="arch-proof-note">held-out unanswerable questions stopped before any model call</span></li>
-        <li><span class="arch-proof-value">0 of 42</span><span class="arch-proof-note">answerable questions refused at that cutoff</span></li>
-        <li><span class="arch-proof-value">0 of 51</span><span class="arch-proof-note">unanswerable questions the cutoff the app actually used would stop</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/rag-refusal-gate/blob/main/README.md" class="arch-num-link">27 of 30</a></span><span class="arch-proof-note">held-out unanswerable questions stopped before any model call</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/rag-refusal-gate/blob/main/README.md" class="arch-num-link">0 of 42</a></span><span class="arch-proof-note">answerable questions refused at that cutoff</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/rag-refusal-gate/blob/main/README.md" class="arch-num-link">0 of 51</a></span><span class="arch-proof-note">unanswerable questions the cutoff the app actually used would stop</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://github.com/Ghon4/rag-refusal-gate">repo</a>
@@ -113,8 +114,8 @@
       <p class="arch-system-line">A test-time guard: an Arabic string literal that carries a character your normaliser would fold can never match folded input, so the guard fails the test instead of shipping the bug. A companion linter puts the same check in the editor.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It tests code for developers by flagging Arabic string literals that would fail to match inputs after text normalisation rules are applied.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">2</span><span class="arch-proof-note">packages, 5 versions between them</span></li>
-        <li><span class="arch-proof-value">0.3.0</span><span class="arch-proof-note">adds a --fix pass that rewrites literals in bulk</span></li>
+        <li><span class="arch-proof-value"><a href="https://pub.dev/packages/arabic_guard" class="arch-num-link">2</a></span><span class="arch-proof-note">packages, 5 versions between them</span></li>
+        <li><span class="arch-proof-value"><a href="https://pub.dev/packages/arabic_guard/changelog" class="arch-num-link">0.3.0</a></span><span class="arch-proof-note">adds a --fix pass that rewrites literals in bulk</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://pub.dev/packages/arabic_guard">arabic_guard</a>
@@ -130,8 +131,8 @@
       <p class="arch-system-line">Paste a note, get a one-line summary and a category, summarised on the phone. A cloud fallback exists and stays switched off until someone turns it on.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It summarizes and categorizes notes locally on Android phones for users without sending text over a network unless cloud mode is selected.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">opt-in</span><span class="arch-proof-note">the cloud fallback stays off until someone turns it on</span></li>
-        <li><span class="arch-proof-value">13</span><span class="arch-proof-note">commits</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/on-device-summary/blob/main/README.md" class="arch-num-link">opt-in</a></span><span class="arch-proof-note">the cloud fallback stays off until someone turns it on</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/on-device-summary/commits/main" class="arch-num-link">13</a></span><span class="arch-proof-note">commits</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://github.com/Ghon4/on-device-summary">repo</a>
@@ -147,8 +148,8 @@
       <p class="arch-system-line">An Arabic-first ordering app for a small grill restaurant a friend runs. The menu and prices come from a sheet the owner edits, the order goes to Telegram through a worker, there are no accounts, and prices are never written by the model.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the published write-up, repo private</span>It helps restaurants take customer orders through chat by classifying incoming messages and pulling prices directly from a menu spreadsheet.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value">live</span><span class="arch-proof-note">on Cloudflare Pages; the repo stays private</span></li>
-        <li><span class="arch-proof-value">0</span><span class="arch-proof-note">accounts: the name, phone and addresses stay on the device</span></li>
+        <li><span class="arch-proof-value"><a href="https://dev.to/ghon4/prices-never-come-from-the-model-letting-an-llm-take-orders-when-real-money-is-involved-m6p" class="arch-num-link">live</a></span><span class="arch-proof-note">on Cloudflare Pages; the repo stays private</span></li>
+        <li><span class="arch-proof-value"><a href="https://dev.to/ghon4/prices-never-come-from-the-model-letting-an-llm-take-orders-when-real-money-is-involved-m6p" class="arch-num-link">0</a></span><span class="arch-proof-note">accounts: the name, phone and addresses stay on the device</span></li>
       </ul>
       <div class="arch-links">
         <a href="https://dev.to/ghon4/prices-never-come-from-the-model-letting-an-llm-take-orders-when-real-money-is-involved-m6p">how it works</a>
@@ -166,27 +167,27 @@
   </div>
 </section>
 
-<section class="arch-section">
+<section class="arch-section" id="upstream">
   <div class="arch-label"><span class="arch-label-dot" aria-hidden="true"></span>Fixes in other people's code</div>
   <p class="arch-lede">Eight pull requests merged into five projects I do not own. Eight more are open.</p>
   <ul class="arch-prs">
-    <li><span class="arch-pr-project">livekit/client-sdk-flutter</span><span class="arch-pr-what">Remote participants now emit a permissions-updated event, and an unchanged permission set is skipped.</span><span class="arch-pr-meta">#1338</span></li>
-    <li><span class="arch-pr-project">DenisovAV/flutter_edge_ai</span><span class="arch-pr-what">A refused turn ends as a context limit and keeps the session instead of killing it.</span><span class="arch-pr-meta">#1000</span></li>
-    <li><span class="arch-pr-project">VeryGoodOpenSource/very_good_cli</span><span class="arch-pr-what">A pubspec.lock entry that cannot be parsed is reported instead of silently skipped.</span><span class="arch-pr-meta">#1858</span></li>
-    <li><span class="arch-pr-project">VeryGoodOpenSource/very_good_cli</span><span class="arch-pr-what">Only the errors a malformed pubspec actually throws are caught.</span><span class="arch-pr-meta">#1877</span></li>
-    <li><span class="arch-pr-project">DenisovAV/flutter_edge_ai</span><span class="arch-pr-what">One image is counted once, not twice, when validating tokens.</span><span class="arch-pr-meta">#1048</span></li>
-    <li><span class="arch-pr-project">DenisovAV/flutter_edge_ai</span><span class="arch-pr-what">The DeepSeek image close tag matches the one the prompt writes.</span><span class="arch-pr-meta">#1051</span></li>
-    <li><span class="arch-pr-project">leancodepl/marionette_mcp</span><span class="arch-pr-what">The CLI ends quietly when the reader closes the output pipe, instead of crashing on it.</span><span class="arch-pr-meta">#164</span></li>
-    <li><span class="arch-pr-project">serverpod/serverpod</span><span class="arch-pr-what">SERVERPOD_PASSWORD_ keys are read without case on Windows.</span><span class="arch-pr-meta">#6127</span></li>
+    <li><span class="arch-pr-project">livekit/client-sdk-flutter</span><span class="arch-pr-what">Remote participants now emit a permissions-updated event, and an unchanged permission set is skipped.</span><span class="arch-pr-meta"><a href="https://github.com/livekit/client-sdk-flutter/pull/1338" class="arch-num-link">#1338</a></span></li>
+    <li><span class="arch-pr-project">DenisovAV/flutter_edge_ai</span><span class="arch-pr-what">A refused turn ends as a context limit and keeps the session instead of killing it.</span><span class="arch-pr-meta"><a href="https://github.com/DenisovAV/flutter_edge_ai/pull/1000" class="arch-num-link">#1000</a></span></li>
+    <li><span class="arch-pr-project">VeryGoodOpenSource/very_good_cli</span><span class="arch-pr-what">A pubspec.lock entry that cannot be parsed is reported instead of silently skipped.</span><span class="arch-pr-meta"><a href="https://github.com/VeryGoodOpenSource/very_good_cli/pull/1858" class="arch-num-link">#1858</a></span></li>
+    <li><span class="arch-pr-project">VeryGoodOpenSource/very_good_cli</span><span class="arch-pr-what">Only the errors a malformed pubspec actually throws are caught.</span><span class="arch-pr-meta"><a href="https://github.com/VeryGoodOpenSource/very_good_cli/pull/1877" class="arch-num-link">#1877</a></span></li>
+    <li><span class="arch-pr-project">DenisovAV/flutter_edge_ai</span><span class="arch-pr-what">One image is counted once, not twice, when validating tokens.</span><span class="arch-pr-meta"><a href="https://github.com/DenisovAV/flutter_edge_ai/pull/1048" class="arch-num-link">#1048</a></span></li>
+    <li><span class="arch-pr-project">DenisovAV/flutter_edge_ai</span><span class="arch-pr-what">The DeepSeek image close tag matches the one the prompt writes.</span><span class="arch-pr-meta"><a href="https://github.com/DenisovAV/flutter_edge_ai/pull/1051" class="arch-num-link">#1051</a></span></li>
+    <li><span class="arch-pr-project">leancodepl/marionette_mcp</span><span class="arch-pr-what">The CLI ends quietly when the reader closes the output pipe, instead of crashing on it.</span><span class="arch-pr-meta"><a href="https://github.com/leancodepl/marionette_mcp/pull/164" class="arch-num-link">#164</a></span></li>
+    <li><span class="arch-pr-project">serverpod/serverpod</span><span class="arch-pr-what">SERVERPOD_PASSWORD_ keys are read without case on Windows.</span><span class="arch-pr-meta"><a href="https://github.com/serverpod/serverpod/pull/6127" class="arch-num-link">#6127</a></span></li>
   </ul>
   <div class="arch-open">
     <h3 class="arch-sub">Still open</h3>
     <ul>
-      <li><span class="arch-pr-project">dart-lang/http</span><span class="arch-pr-meta">#2169, #2172</span></li>
-      <li><span class="arch-pr-project">dart-lang/pana</span><span class="arch-pr-meta">#1658</span></li>
-      <li><span class="arch-pr-project">pleiondev/flutter3d</span><span class="arch-pr-meta">#93, #101</span></li>
-      <li><span class="arch-pr-project">livekit/client-sdk-flutter</span><span class="arch-pr-meta">#1357, #1358</span></li>
-      <li><span class="arch-pr-project">simonw/llm</span><span class="arch-pr-meta">#2004</span></li>
+      <li><span class="arch-pr-project">dart-lang/http</span><span class="arch-pr-meta"><a href="https://github.com/dart-lang/http/pull/2169" class="arch-num-link">#2169</a> <a href="https://github.com/dart-lang/http/pull/2172" class="arch-num-link">#2172</a></span></li>
+      <li><span class="arch-pr-project">dart-lang/pana</span><span class="arch-pr-meta"><a href="https://github.com/dart-lang/pana/pull/1658" class="arch-num-link">#1658</a></span></li>
+      <li><span class="arch-pr-project">pleiondev/flutter3d</span><span class="arch-pr-meta"><a href="https://github.com/pleiondev/flutter3d/pull/93" class="arch-num-link">#93</a> <a href="https://github.com/pleiondev/flutter3d/pull/101" class="arch-num-link">#101</a></span></li>
+      <li><span class="arch-pr-project">livekit/client-sdk-flutter</span><span class="arch-pr-meta"><a href="https://github.com/livekit/client-sdk-flutter/pull/1357" class="arch-num-link">#1357</a> <a href="https://github.com/livekit/client-sdk-flutter/pull/1358" class="arch-num-link">#1358</a></span></li>
+      <li><span class="arch-pr-project">simonw/llm</span><span class="arch-pr-meta"><a href="https://github.com/simonw/llm/pull/2004" class="arch-num-link">#2004</a></span></li>
     </ul>
   </div>
 </section>
@@ -194,8 +195,8 @@
 <section class="arch-section">
   <div class="arch-label"><span class="arch-label-dot" aria-hidden="true"></span>What did not work</div>
   <div class="arch-misses">
-    <div class="arch-miss"><h3 class="arch-miss-head">The bench misses what it cannot see</h3><p>repo-investigator proves 4 of 5 known defects. The fifth is the one that matters: given only a commit and the files a fix touched, with no reproduction handed to it, it stopped with no candidate clearing its bar. CI now reports that number and fails if a supplied case regresses, so it cannot quietly disappear.</p></div>
-    <div class="arch-miss"><h3 class="arch-miss-head">The guard never fired</h3><p>The retrieval cutoff in document-chat-rag was 0.6 and never fired once on the real corpus. Every refusal was coming from the model. The eval is what showed it, and the 93-question experiment is what replaced the guess.</p></div>
+    <div class="arch-miss"><h3 class="arch-miss-head">The bench misses what it cannot see</h3><p>repo-investigator proves every case where the defect and its reproduction are handed to it: four of four. The fifth is a different question, and the one that matters: given only a commit and the files a fix touched, with no reproduction, it stopped with no candidate clearing its bar. CI now reports that number and fails if a supplied case regresses, so it cannot quietly disappear.</p></div>
+    <div class="arch-miss"><h3 class="arch-miss-head">The guard never fired</h3><p>The retrieval cutoff in document-chat-rag was 0.6 and never fired once on the real corpus. Every refusal was coming from the model. The eval is what showed it. The 93-question experiment that followed measured what a different cutoff would have done; the deployed app still runs 0.6.</p></div>
     <div class="arch-miss"><h3 class="arch-miss-head">The package shipped and moved nothing measurable</h3><p>arabic_guard went out in three versions and a linter, and it moved nothing I can measure: no issue, no mention, nobody I know using it. The lesson I took from it is the bar any next package has to clear, not the package itself.</p></div>
     <div class="arch-miss"><h3 class="arch-miss-head">Two pull requests closed without merging</h3><p>pydantic-ai #16471 was closed by their bot, because the issue has to be assigned first. serverpod #6126 was superseded by #6127, which merged. Both are still on the record.</p></div>
     <div class="arch-miss"><h3 class="arch-miss-head">Most of the year left no public trace</h3><p>Nothing landed in January, February, June, July or August, and two of the projects above live in private repos and are not counted in that line. What this page records honestly is seven weeks of hard work at the end of the year, not twelve months of it.</p></div>

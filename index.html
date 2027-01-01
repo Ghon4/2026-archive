@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2026, counted - Mohamed Ghoniem</title>
-<meta name="description" content="A year of public work: seven systems, 691 commits, and the numbers behind them.">
+<meta name="description" content="A year of public work: seven systems, 727 commits, and the numbers behind them.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
@@ -22,14 +22,14 @@
   <p class="arch-standfirst">The systems I shipped this year, the fixes that landed in other people's code, the numbers behind both, and the parts that did not work. Every number and every pull request here links to the query, the README or the pull request that proves it.</p>
   <p class="arch-byline">Mohamed Ghoniem, senior software engineer in Cairo. Flutter and AI systems.</p>
   <dl class="arch-stats">
-    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/search?q=author%3AGhon4+committer-date%3A2026-01-01..2026-12-31&type=commits" class="arch-num-link">691</a></dt><dd class="arch-stat-note">commits authored in 2026</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/search?q=author%3AGhon4+committer-date%3A2026-01-01..2026-12-31&type=commits" class="arch-num-link">727</a></dt><dd class="arch-stat-note">commits authored in 2026</dd></div>
     <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/search?q=author%3AGhon4+is%3Apr+is%3Amerged+created%3A2026-01-01..2026-12-31&type=issues" class="arch-num-link">70</a></dt><dd class="arch-stat-note">pull requests merged</dd></div>
     <div class="arch-stat"><dt class="arch-stat-value"><a href="#upstream" class="arch-num-link">8</a></dt><dd class="arch-stat-note">of those in code I do not own</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/Ghon4?tab=repositories" class="arch-num-link">15</a></dt><dd class="arch-stat-note">public repos started this year</dd></div>
-    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://dev.to/ghon4" class="arch-num-link">10</a></dt><dd class="arch-stat-note">posts published</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://github.com/Ghon4?tab=repositories" class="arch-num-link">16</a></dt><dd class="arch-stat-note">public repos started this year</dd></div>
+    <div class="arch-stat"><dt class="arch-stat-value"><a href="https://dev.to/ghon4" class="arch-num-link">11</a></dt><dd class="arch-stat-note">posts published</dd></div>
     <div class="arch-stat"><dt class="arch-stat-value"><a href="https://pub.dev/packages/arabic_guard" class="arch-num-link">2</a></dt><dd class="arch-stat-note">packages on pub.dev</dd></div>
   </dl>
-  <p class="arch-turn">Ten months of the year left 38 commits between them. December alone left 566.</p>
+  <p class="arch-turn">Ten months of the year left 38 commits between them. December alone left 602.</p>
 </header>
 
 <section class="arch-section">
@@ -79,8 +79,8 @@
       <p class="arch-system-line">An agent that reads a repository, picks one defect it can prove is real, writes the test that fails because of it, fixes it, reruns the suite, and packages the pull request under my name.</p>
       <p class="arch-gen"><span class="arch-gen-tag">Gemini, from the repo's README</span>It helps developers by finding a provable defect in a repository, writing a failing test, implementing a fix, and packaging a pull request.</p>
       <ul class="arch-proofs">
-        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/repo-investigator/blob/main/README.md" class="arch-num-link">165</a></span><span class="arch-proof-note">tests covering the tool itself</span></li>
-        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/repo-investigator/pulls?q=is%3Apr+is%3Amerged" class="arch-num-link">29</a></span><span class="arch-proof-note">pull requests merged in its own repo</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/repo-investigator/actions/workflows/ci.yml" class="arch-num-link">203</a></span><span class="arch-proof-note">tests covering the tool itself</span></li>
+        <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/repo-investigator/pulls?q=is%3Apr+is%3Amerged" class="arch-num-link">39</a></span><span class="arch-proof-note">pull requests merged in its own repo</span></li>
         <li><span class="arch-proof-value"><a href="https://github.com/Ghon4/mal-ledger/pull/4" class="arch-num-link">1</a></span><span class="arch-proof-note">real pull request opened by the tool, merged: mal-ledger #4</span></li>
       </ul>
       <div class="arch-links">
@@ -195,7 +195,7 @@
 <section class="arch-section">
   <div class="arch-label"><span class="arch-label-dot" aria-hidden="true"></span>What did not work</div>
   <div class="arch-misses">
-    <div class="arch-miss"><h3 class="arch-miss-head">The bench misses what it cannot see</h3><p>repo-investigator proves every case where the defect and its reproduction are handed to it: four of four. The fifth is a different question, and the one that matters: given only a commit and the files a fix touched, with no reproduction, it stopped with no candidate clearing its bar. CI now reports that number and fails if a supplied case regresses, so it cannot quietly disappear.</p></div>
+    <div class="arch-miss"><h3 class="arch-miss-head">The bench misses what it cannot see</h3><p>repo-investigator proves every case where the defect and its reproduction are handed to it: four of four. The other three are a different question, and the one that matters: given only a commit and the files a fix touched, with no reproduction, it stopped with no candidate clearing its bar. CI now reports that number and fails if a supplied case regresses, so it cannot quietly disappear.</p></div>
     <div class="arch-miss"><h3 class="arch-miss-head">The guard never fired</h3><p>The retrieval cutoff in document-chat-rag was 0.6 and never fired once on the real corpus. Every refusal was coming from the model. The eval is what showed it. The 93-question experiment that followed measured what a different cutoff would have done; the deployed app still runs 0.6.</p></div>
     <div class="arch-miss"><h3 class="arch-miss-head">The package shipped and moved nothing measurable</h3><p>arabic_guard went out in three versions and a linter, and it moved nothing I can measure: no issue, no mention, nobody I know using it. The lesson I took from it is the bar any next package has to clear, not the package itself.</p></div>
     <div class="arch-miss"><h3 class="arch-miss-head">Two pull requests closed without merging</h3><p>pydantic-ai #16471 was closed by their bot, because the issue has to be assigned first. serverpod #6126 was superseded by #6127, which merged. Both are still on the record.</p></div>
@@ -219,8 +219,9 @@
 
 <section class="arch-section">
   <div class="arch-label"><span class="arch-label-dot" aria-hidden="true"></span>Writing</div>
-  <p class="arch-lede">Ten posts, one per bug or decision. Each one is a thing that broke and what fixed it.</p>
+  <p class="arch-lede">Eleven posts: ten are one bug or decision each, and the last one is this page.</p>
   <ul class="arch-posts">
+    <li><a href="https://dev.to/ghon4/2026-counted-seven-systems-691-commits-and-the-parts-that-did-not-work-elo">2026, counted</a></li>
     <li><a href="https://dev.to/ghon4/a-permission-change-your-flutter-app-never-hears-about-bn5">A permission change your Flutter app never hears about</a></li>
     <li><a href="https://dev.to/ghon4/the-guard-i-shipped-had-never-fired-once-and-the-eval-is-what-told-me-3510">The guard I shipped had never fired once, and the eval is what told me</a></li>
     <li><a href="https://dev.to/ghon4/a-cli-that-dies-when-you-pipe-it-into-head-and-the-exit-code-that-fixes-it-1bam">A CLI that dies when you pipe it into head, and the exit code that fixes it</a></li>
@@ -236,7 +237,7 @@
 
 <footer class="arch-foot">
   <p class="arch-gen-note">The one-line summary under each project is written by Gemini (gemini-3.8-flash) from that project's own README, or from its published write-up where the repo is private, and is labelled as generated. Those lines carry no figures; the numbers on each card are the counted ones from the sources named here.</p>
-  <p>Counted on 30 December 2026 from the GitHub API, pub.dev, the dev.to API and the repositories' own READMEs. Test counts and eval results are the figures those READMEs state. Nothing here is rounded up; where a number could not be checked against the code, it is not on this page.</p>
+  <p>Counted on 1 January 2027 from the GitHub API, pub.dev, the dev.to API and the repositories' own READMEs. Test counts and eval results are the figures those READMEs and CI runs state. Nothing here is rounded up; where a number could not be checked against the code, it is not on this page.</p>
   <p class="arch-sign">Mohamed Ghoniem - Cairo - <a href="https://ghon4.github.io">ghon4.github.io</a></p>
 </footer>
 

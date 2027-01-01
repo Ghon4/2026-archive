@@ -28,7 +28,7 @@ python3 scripts/check.py
 
 ## Where the numbers come from
 
-Every figure was read on 30 December 2026 from the GitHub API (commits, merged pull requests, repositories), the pub.dev API (packages and versions), the dev.to API (posts), and the projects' own READMEs (test counts and eval results). Where a number could not be checked against the code, it is not on the page.
+Every figure was read on 1 January 2027 from the GitHub API (commits, merged pull requests, repositories), the pub.dev API (packages and versions), the dev.to API (posts), and the projects' own READMEs (test counts and eval results). Where a number could not be checked against the code, it is not on the page.
 
 The one-line summary under each project is written by Gemini (`gemini-3.8-flash`) from that project's own README, and is labelled as generated on the page. Those lines carry no figures.
 
